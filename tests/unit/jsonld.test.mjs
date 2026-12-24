@@ -18,7 +18,7 @@ test('LocalBusiness node', () => {
   assert.equal(b.email, primaryEmail());
   const expectedAddress = {
     '@type': 'PostalAddress',
-    streetAddress: '4A, 44/3 Swarnolota, Sha-sab bari, Bottola, Azimpur',
+    streetAddress: '4A, 33/3 (3-A), Shornolota, Sha-Sab Bari, Bottola, Azimpur',
     addressLocality: 'Dhaka',
     addressCountry: 'BD',
   };

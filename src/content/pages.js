@@ -27,7 +27,7 @@ export const pages = {
   contact: {
     path: '/contact',
     title: 'Contact Infyta – Azimpur, Dhaka',
-    description: 'Visit Infyta at Swarnolota, Bottola, Azimpur, Dhaka, or call +880 1318 121558. Open Saturday–Thursday, 9 AM–6 PM. Get a free IT consultation.',
+    description: 'Visit Infyta at Shornolota, Bottola, Azimpur, Dhaka, or call +880 1318 121558. Open Saturday–Thursday, 9 AM–6 PM. Get a free IT consultation.',
     absoluteTitle: true,
   },
 };

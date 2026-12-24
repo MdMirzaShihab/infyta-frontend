@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import { loadPage } from './helpers.mjs';
 import { services } from '../../src/content/services.js';
 import { expertise } from '../../src/content/expertise.js';
-import { chiefAdvisor } from '../../src/content/team.js';
 import { pages } from '../../src/content/pages.js';
 import { site } from '../../src/content/site.js';
 
@@ -63,11 +62,9 @@ test('expertise schedule', () => {
   assert.deepEqual(table.querySelectorAll('thead th').map((th) => th.textContent.trim()), ['Domain', 'What we work with', 'Certifications and specialists']);
   assert.deepEqual(table.querySelectorAll('tbody th').map((th) => th.textContent.trim()), expertise.map((e) => e.title));
 });
-test('chief advisor band', () => {
-  const band = main.querySelector('section.inverse#advisor');
-  assert.equal(band.querySelector('img').getAttribute('alt'), 'Md. Arif, Chief Advisor at Infyta');
-  for (const h of chiefAdvisor.highlights) assert.ok(band.textContent.includes(h), h);
-  assert.equal(band.querySelector('a[href="/team"]').textContent.trim(), 'View Our Team');
+test('the home page does not show the chief advisor', () => {
+  assert.equal(main.querySelector('#advisor'), null);
+  assert.ok(!text.includes('Our Chief Advisor'));
 });
 test('call to action and contact panel', () => {
   for (const needle of ['Ready to Transform Your Business?', 'Dhaka time', 'আজিমপুর, ঢাকা', 'Open in Google Maps']) assert.ok(text.includes(needle), needle);

@@ -123,7 +123,7 @@ curl -sI http://infyta.com/ | head -3
 
 1. Create or claim the profile with exactly this information:
    - Name: Infyta
-   - Address: 4A, 44/3 Swarnolota, Sha-sab bari, Bottola, Azimpur, Dhaka, Bangladesh
+   - Address: 4A, 33/3 (3-A), Shornolota, Sha-Sab Bari, Bottola, Azimpur, Dhaka, Bangladesh
    - Phone: +880 1318 121558
    - Hours: Saturday–Thursday 9 AM–6 PM, Friday closed
    - Website: https://infyta.com

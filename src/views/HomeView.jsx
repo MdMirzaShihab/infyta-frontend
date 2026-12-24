@@ -3,7 +3,7 @@ import OfficeIso from "@/components/drawing/OfficeIso";
 import ServiceRow from "@/components/ServiceRow";
 import Schedule from "@/components/Schedule";
 import TitleBlock from "@/components/TitleBlock";
-import AdvisorBand from "@/components/AdvisorBand";
+// import AdvisorBand from "@/components/AdvisorBand";
 import ContactPanel from "@/components/ContactPanel";
 import { PhoneIcon, WhatsAppIcon } from "@/components/Icons";
 import { services } from "@/content/services";
@@ -64,7 +64,8 @@ export default function HomeView({ email }) {
         </div>
       </section>
 
-      <AdvisorBand />
+      {/* Hidden at the owner's request (the Team page still shows it). To restore, uncomment this and its import. */}
+      {/* <AdvisorBand /> */}
 
       <section className="band band--cta" id="contact">
         <div className="wrap contact">

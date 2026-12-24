@@ -1,6 +1,6 @@
 export const SITE_URL = 'https://infyta.com';
 
-const addressDisplay = '4A, 44/3 Swarnolota, Sha-sab bari, Bottola, Azimpur, Dhaka, Bangladesh';
+const addressDisplay = '4A, 33/3 (3-A), Shornolota, Sha-Sab Bari, Bottola, Azimpur, Dhaka, Bangladesh';
 
 export const site = {
   name: 'Infyta',
@@ -10,7 +10,7 @@ export const site = {
   logo: '/images/infyta-logo.png',
   address: {
     display: addressDisplay,
-    streetAddress: '4A, 44/3 Swarnolota, Sha-sab bari, Bottola, Azimpur',
+    streetAddress: '4A, 33/3 (3-A), Shornolota, Sha-Sab Bari, Bottola, Azimpur',
     addressLocality: 'Dhaka',
     addressCountry: 'BD',
     // Optional: postalCode: '1000' (string) -> added to JSON-LD PostalAddress. It is NOT

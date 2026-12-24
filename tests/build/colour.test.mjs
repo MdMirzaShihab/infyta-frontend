@@ -12,7 +12,7 @@ test('home: band grounds and slabs', () => {
   const cta = main.querySelector('section#contact');
   assert.ok(has(cta, 'band', 'band--cta'));
   assert.ok(has(cta.querySelector('.panel'), 'paper-card', 'on-slab'));
-  assert.ok(has(main.querySelector('.portrait'), 'on-slab', 'on-slab--lg'));
+  assert.ok(has(loadPage('/team').doc.querySelector('main .portrait'), 'on-slab', 'on-slab--lg'));
   assert.ok(has(main.querySelector('.sheet--hero'), 'on-slab'));
 });
 

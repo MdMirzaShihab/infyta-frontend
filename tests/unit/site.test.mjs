@@ -4,8 +4,8 @@ import { site, absoluteUrl } from '../../src/content/site.js';
 import { primaryEmail, publicEmails } from '../../src/content/email.js';
 
 test('NAP is exact', () => {
-  assert.equal(site.address.display, '4A, 44/3 Swarnolota, Sha-sab bari, Bottola, Azimpur, Dhaka, Bangladesh');
-  assert.equal(site.address.streetAddress, '4A, 44/3 Swarnolota, Sha-sab bari, Bottola, Azimpur');
+  assert.equal(site.address.display, '4A, 33/3 (3-A), Shornolota, Sha-Sab Bari, Bottola, Azimpur, Dhaka, Bangladesh');
+  assert.equal(site.address.streetAddress, '4A, 33/3 (3-A), Shornolota, Sha-Sab Bari, Bottola, Azimpur');
   assert.equal(site.phone.display, '+880 1318 121558');
   assert.equal(site.phone.e164, '+8801318121558');
 });
