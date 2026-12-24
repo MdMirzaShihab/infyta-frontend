@@ -67,9 +67,11 @@ export function MainLinks({ serviceLinks }) {
           ))}
         </div>
       </li>
+      {/* hidden: team
       <li>
         <Link href="/team" aria-current={current("/team")}>Team</Link>
       </li>
+      */}
       <li>
         <Link href="/about" aria-current={current("/about")}>About</Link>
       </li>
@@ -172,7 +174,7 @@ export function MobileMenu({ logo, serviceLinks }) {
               <Link key={href} href={href} aria-current={current(href)}>{label}</Link>
             ))}
           </div>
-          <Link href="/team" aria-current={current("/team")}>Team</Link>
+          {/* hidden: team <Link href="/team" aria-current={current("/team")}>Team</Link> */}
           <Link href="/about" aria-current={current("/about")}>About</Link>
           <Link href="/contact" aria-current={current("/contact")}>Contact</Link>
         </nav>

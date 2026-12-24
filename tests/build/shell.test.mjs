@@ -8,7 +8,7 @@ import { services } from '../../src/content/services.js';
 import { site } from '../../src/content/site.js';
 import { primaryEmail } from '../../src/content/email.js';
 
-const TOP = ['/', '/services', '/team', '/about', '/contact'];
+const TOP = ['/', '/services', '/about', '/contact'];
 const SERVICE_PATHS = services.map((s) => `/services/${s.slug}`);
 
 test('the Services list opens on keyboard focus with JavaScript off', () => {

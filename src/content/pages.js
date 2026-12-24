@@ -48,7 +48,7 @@ export function allPaths() {
     '/services/security-surveillance',
     '/services/server-cloud-solutions',
     '/about',
-    '/team',
+    // '/team', // hidden: team (see docs/hidden/README.md)
     '/contact',
   ];
 }

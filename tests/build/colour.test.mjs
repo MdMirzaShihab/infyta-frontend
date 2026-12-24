@@ -12,7 +12,6 @@ test('home: band grounds and slabs', () => {
   const cta = main.querySelector('section#contact');
   assert.ok(has(cta, 'band', 'band--cta'));
   assert.ok(has(cta.querySelector('.panel'), 'paper-card', 'on-slab'));
-  assert.ok(has(loadPage('/team').doc.querySelector('main .portrait'), 'on-slab', 'on-slab--lg'));
   assert.ok(has(main.querySelector('.sheet--hero'), 'on-slab'));
 });
 
@@ -29,7 +28,7 @@ for (const s of services) {
     assert.ok(has(main.querySelector('.panel.endcta'), 'on-slab'));
   });
 }
-test('services index, about, team, contact: grounds and slabs', () => {
+test('services index, about, contact: grounds and slabs', () => {
   const idx = loadPage('/services').doc.querySelector('main');
   assert.ok(has(idx.querySelector('.key').closest('section'), 'band', 'band--alt'));
   const end = idx.querySelector('.panel.endcta');
@@ -38,8 +37,6 @@ test('services index, about, team, contact: grounds and slabs', () => {
   assert.ok(has(about.querySelector('.statements').closest('section'), 'band--alt'));
   assert.ok(has(about.querySelector('.values').closest('section'), 'band--tint'));
   assert.ok(!has(about.querySelector('.titleblock--facts').closest('section'), 'band--flush'));
-  const team = loadPage('/team').doc.querySelector('main');
-  assert.ok(has(team.querySelector('section#expertise'), 'band--tint'));
   const contact = loadPage('/contact').doc.querySelector('main');
   assert.ok(has(contact.querySelector('section.cpage'), 'band', 'band--alt'));
   assert.ok(has(contact.querySelector('.cpage .panel'), 'on-slab'));

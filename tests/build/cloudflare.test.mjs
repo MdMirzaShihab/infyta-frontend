@@ -7,7 +7,7 @@ import { allPaths } from '../../src/content/pages.js';
 
 const read = (name) => readFileSync(join(OUT, name), 'utf8');
 
-test('_redirects has exactly the 3 service redirects', () => {
+test('_redirects has the 3 service redirects and the hidden Team page', () => {
   const lines = read('_redirects')
     .split('\n')
     .map((l) => l.trim().replace(/\s+/g, ' '))
@@ -16,6 +16,7 @@ test('_redirects has exactly the 3 service redirects', () => {
     '/services/training-certification /services 301',
     '/services/mobile-applications /services/software-development 301',
     '/services/cloud-services /services/server-cloud-solutions 301',
+    '/team /about 302',
   ]);
 });
 

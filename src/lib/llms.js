@@ -24,7 +24,8 @@ export function buildLlmsTxt(s = site, svc = services) {
     '## Company',
     '',
     `- [About](${SITE_URL}/about): ${pages.about.description}`,
-    `- [Team](${SITE_URL}/team): ${pages.team.description}`,
+    // hidden: team
+    // `- [Team](${SITE_URL}/team): ${pages.team.description}`,
     '',
     '## Contact',
     '',

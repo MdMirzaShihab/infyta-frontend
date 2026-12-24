@@ -58,7 +58,6 @@ for (const path of allPaths()) {
       assert.ok(ofType('Service').some((n) => n['@id'] === absoluteUrl(path) + '#service'));
     }
     if (path === '/services') assert.equal(ofType('ItemList')[0]?.itemListElement.length, 5);
-    if (path === '/team') assert.ok(ofType('Person').some((n) => n.name === 'Md. Arif'));
     if (path === '/about') assert.ok(ofType('AboutPage').length);
     if (path === '/contact') assert.ok(ofType('ContactPage').length);
   });
@@ -77,7 +76,7 @@ test('_not-found.html is noindex', () => {
 test('sitemap.xml lists exactly the site routes', () => {
   const xml = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => norm(m[1]));
-  assert.equal(locs.length, 10);
+  assert.equal(locs.length, 9);
   assert.deepEqual([...locs].sort(), allPaths().map((p) => norm(absoluteUrl(p))).sort());
 });
 

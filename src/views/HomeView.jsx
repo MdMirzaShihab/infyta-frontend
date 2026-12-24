@@ -64,7 +64,7 @@ export default function HomeView({ email }) {
         </div>
       </section>
 
-      {/* Hidden at the owner's request (the Team page still shows it). To restore, uncomment this and its import. */}
+      {/* hidden: team. To restore, uncomment this and its import. */}
       {/* <AdvisorBand /> */}
 
       <section className="band band--cta" id="contact">

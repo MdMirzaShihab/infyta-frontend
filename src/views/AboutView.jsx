@@ -68,6 +68,7 @@ export default function AboutView({ email }) {
         </div>
       </section>
 
+      {/* hidden: team
       <section className="band inverse">
         <div className="wrap endcta">
           <div>
@@ -77,6 +78,7 @@ export default function AboutView({ email }) {
           <Link className="btn" href="/team">{about.teamCta.button}</Link>
         </div>
       </section>
+      */}
     </>
   );
 }

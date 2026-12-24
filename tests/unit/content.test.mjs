@@ -4,9 +4,9 @@ import { pages, allPaths } from '../../src/content/pages.js';
 import { services, getService } from '../../src/content/services.js';
 
 const fullTitle = (t, abs) => (abs ? t : `${t} | Infyta`);
-test('allPaths lists the 10 routes', () => {
-  assert.deepEqual(allPaths(), ['/', '/services', ...services.map(s => `/services/${s.slug}`), '/about', '/team', '/contact']);
-  assert.equal(allPaths().length, 10);
+test('allPaths lists the 9 routes', () => {
+  assert.deepEqual(allPaths(), ['/', '/services', ...services.map(s => `/services/${s.slug}`), '/about', '/contact']);
+  assert.equal(allPaths().length, 9);
 });
 test('five services with the agreed slugs', () => {
   assert.deepEqual(services.map(s => s.slug), ['software-development','network-infrastructure','it-support-consultancy','security-surveillance','server-cloud-solutions']);
